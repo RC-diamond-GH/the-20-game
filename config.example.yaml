@@ -1,0 +1,19 @@
+asker_providers:
+  openai_compatible:
+    kind: openai
+    base_url: "https://api.openai.com/v1"
+    api_key_env: "OPENAI_API_KEY"
+    timeout_secs: 60
+
+  gemini:
+    kind: gemini
+    api_key_env: "GEMINI_API_KEY"
+    # base_url: "https://generativelanguage.googleapis.com"
+    timeout_secs: 60
+
+# 判定者固定走 DeepSeek V3（deepseek-chat）
+judge:
+  base_url: "https://api.deepseek.com/v1"
+  api_key_env: "DEEPSEEK_API_KEY"
+  default_model: "deepseek-chat"
+  timeout_secs: 60
